@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/*
+!data/sample.csv
+results/*
+!results/forecast.png
+.DS_Store
+.vscode/
+.idea/
